@@ -4,9 +4,6 @@ Welcome to Roorda-Tuten Labs GitHub!
 
 This repo is a work in progress.  Reach out with questions, or try the [github trouble shooting slack](https://tutenroordalabs.slack.com/archives/C04A032RD8V)
 
-## Table of Contents
-We split this repo out into different sections, each one has a summary of what's inside to make it easy to browse.
-
 ## Onboarding 
 If you're a new lab member. Here are the [onboarding docs](/https://docs.google.com/document/d/1Qb9WgHGD2dweTWepdiAfWHNEH0rsIqqcax5pr1s5NUg/edit?usp=sharing).
 
@@ -19,12 +16,15 @@ If you're a new lab member. Here are the [onboarding docs](/https://docs.google.
 
 ## Hardware
 
+
+## Data Backup/Computer Networks
+
 ## Other Resources
 - Wizard
 - Will's Walk
-- [Roorda Labs Website](http://roorda.vision.berkeley.edu/)
-
-## Data Backup/Computer Networks
+- [Roorda Lab Website](http://roorda.vision.berkeley.edu/)
+- [Markdown Quick Reference)(https://wordpress.com/support/markdown-quick-reference/)
+- [Github User Guide Slides](https://docs.google.com/presentation/d/1mGoY5XCs_USx4wT4OFuGpPFZUJcCEuM_cTGHnZhKKdQ/edit?usp=sharing)
 
 
 ## Support
